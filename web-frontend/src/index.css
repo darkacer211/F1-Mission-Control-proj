@@ -1,0 +1,42 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;700&family=Chakra+Petch:wght@400;600;700&display=swap');
+
+body {
+  @apply bg-[#050505] text-gray-200 font-sans overflow-x-hidden;
+  /* Carbon Fiber Micro-Weave (Procedural) */
+  background-image:
+    radial-gradient(circle at center, transparent 0%, #000 120%),
+    repeating-linear-gradient(45deg, rgba(255, 255, 255, 0.01) 0px, rgba(255, 255, 255, 0.01) 1px, transparent 1px, transparent 4px),
+    repeating-linear-gradient(135deg, rgba(255, 255, 255, 0.01) 0px, rgba(255, 255, 255, 0.01) 1px, transparent 1px, transparent 4px);
+  background-size: 100% 100%, 8px 8px, 8px 8px;
+}
+
+/* Zero-Chrome Glass */
+.glass-panel {
+  @apply bg-[#0A0A0A]/60 backdrop-blur-md rounded-xl border border-white/10;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.02);
+}
+
+/* Typography Config */
+.font-display {
+  font-family: 'Chakra Petch', sans-serif;
+}
+
+.font-technical {
+  font-family: 'Inter', sans-serif;
+}
+
+.font-terminal {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* Numeric Stability */
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}
+
+/* LED Bloom */
+.text-bloom {
+  text-shadow: 0 0 8px currentColor;
+}
